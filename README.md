@@ -1,6 +1,8 @@
 # 💫 About Me:
-Backend Developer specializing in TypeScript, Node.js, and scalable API architectures. <br>
-Building production applications with REST & GraphQL APIs, PostgreSQL, MongoDB, and cloud technologies.
+Backend Developer | API Enthusiast | LeetCode Grinder <br>
+<br>
+Building scalable applications with TypeScript, Node.js & databases. <br>
+Love solving problems, one endpoint and one algorithm at a time.
 
 
 ## 🌐 Socials:
